@@ -1,0 +1,13 @@
+{
+  "_comment": "Tier -> model map per vendor. Edit models here, then run scripts/sync-agents.py. Tiers: fast = cheap/quick lookups, balanced = everyday coding, deep = architecture/review reasoning.",
+  "claude": {
+    "fast": "haiku",
+    "balanced": "sonnet",
+    "deep": "opus"
+  },
+  "ollama": {
+    "fast": "llama3.2:3b",
+    "balanced": "qwen2.5-coder:14b",
+    "deep": "qwen2.5-coder:32b"
+  }
+}
